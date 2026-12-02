@@ -10,10 +10,10 @@
     <Company>Assimilation Software</Company>
     <AssemblyProduct>Maroon</AssemblyProduct>
     <Copyright>Copyright © Assimilation Software 2026</Copyright>
-    <Version>0.5.5.0</Version>
-    <FileVersion>0.5.5.0</FileVersion>
-    <InformationalVersion>0.5.5.0</InformationalVersion>
-    <PackageVersion>0.5.5.0</PackageVersion>
+    <Version>0.5.6.0</Version>
+    <FileVersion>0.5.6.0</FileVersion>
+    <InformationalVersion>0.5.6.0</InformationalVersion>
+    <PackageVersion>0.5.6.0</PackageVersion>
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="coverlet.collector" Version="10.1.1">

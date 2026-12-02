@@ -54,3 +54,5 @@ Because sometimes the internet isn't available, or sometimes the servers are dow
 	- Fix exception on obsolete revision search.
 - 2026-08-10: Build 0.5.5.0
 	- Fix Update methods to always bump the version IDs.
+- 2026-12-02: Build 0.5.6.0
+	- Fix time log CSV headers.
