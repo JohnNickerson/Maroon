@@ -12,13 +12,23 @@
     <FileVersion>0.5.6.0</FileVersion>
     <InformationalVersion>0.5.6.0</InformationalVersion>
     <PackageVersion>0.5.6.0</PackageVersion>
+
+    <PackageId>Maroon</PackageId>
+    <Authors>John Nickerson</Authors>
+    <Description>A data-storage library intended for offline, peer-to-peer, occasionally-connected machines, using sync-friendly file storage methods.</Description>
+    <RepositoryUrl>https://github.com/JohnNickerson/Maroon</RepositoryUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="LiteDB" Version="5.0.21" />
+    <None Include="..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+  <PropertyGroup>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+  <ItemGroup>
     <PackageReference Include="Microsoft.Data.SQLite" Version="11.0.0" />
     <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
     <PackageReference Include="SharpSerializer" Version="4.0.2" />
-    <PackageReference Include="SQLite" Version="3.54.1" />
     <PackageReference Include="System.IO.Abstractions" Version="23.1.0" />
   </ItemGroup>
 </Project>

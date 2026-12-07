@@ -6,7 +6,6 @@ using System.Threading;
 using AssimilationSoftware.Maroon.Annotations;
 using AssimilationSoftware.Maroon.Interfaces;
 using AssimilationSoftware.Maroon.Model;
-using LiteDB;
 // ReSharper disable InconsistentNaming
 // ReSharper disable MemberCanBePrivate.Global
 
